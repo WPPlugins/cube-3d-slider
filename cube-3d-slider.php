@@ -3,7 +3,7 @@
 /*
 Plugin Name: Cube 3D Slider
 Plugin URI: 
-Version: 1.13
+Version: 1.14
 Description: Display beautiful 3D cube sliders
 Author: Manu225
 Author URI: 

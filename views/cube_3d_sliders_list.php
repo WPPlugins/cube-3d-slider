@@ -355,28 +355,12 @@
 
 
 if(sizeof($cubes) > 0)
-
-
-
 {
 
-
-
 	foreach($cubes as $cube)
-
-
-
 	{
 
-
-
-		$cube->anim_axes = explode(',', $cube->anim_axes);
-
-
-
 		echo '<div class="cube-3d-slider"><form action="" method="post" class="form_c3s">';
-
-
 
 		wp_nonce_field( 'update_c3s_'.(int)$cube->id, "_wpnonce", true );
 
@@ -554,7 +538,7 @@ if(sizeof($cubes) > 0)
 
 
 
-		Shortcode : <input type="text" value="[cube-3d-slider id='.(int)$cube->id.']" readonly onClick="this.select()" />
+		Shortcode : <input type="text" value="[cube-3d-slider id='.(int)$cube->id.']" readonly onClick="this.select()" /> (see <a href="'.admin_url('admin.php?page=cube_3d_sliders_help').'">Help page</a> to customize your Cube)
 
 
 

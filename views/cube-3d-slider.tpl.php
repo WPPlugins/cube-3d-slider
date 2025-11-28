@@ -226,7 +226,7 @@
 
 
 
-<div id="cube-3d-slider-<?php echo (int)$atts['id'] ?>" class="cube-3d-slider <?php echo ($atts['autoplay'] == 'true' ? 'autoplay' : '') ?>">
+<div id="cube-3d-slider-<?php echo (int)$atts['id'] ?>" class="cube-3d-slider <?php echo (isset($atts['autoplay']) ? 'autoplay' : '') ?>">
 
     <div class="slider show-front">
 
@@ -316,7 +316,7 @@
 
     </div>
 
-    <?php if ($atts['arrows'] != 'false') : ?>
+    <?php if (!isset($atts['arrows'])) : ?>
 
 	    <a href="#" class="prev"></a>
 

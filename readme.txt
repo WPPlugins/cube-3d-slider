@@ -3,9 +3,9 @@ Contributors: manu225
 Donate link: http://www.info-d-74.com
 Tags: cube, 3d, slider, rotation, animation
 Requires at least: 3.5
-Tested up to: 6.8
+Tested up to: 6.9
 Requires PHP: 5.6
-Stable tag: 1.13
+Stable tag: 1.14
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
