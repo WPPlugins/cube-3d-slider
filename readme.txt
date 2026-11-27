@@ -3,9 +3,9 @@ Contributors: manu225
 Donate link: http://www.info-d-74.com
 Tags: cube, 3d, slider, rotation, animation
 Requires at least: 3.5
-Tested up to: 6.9
+Tested up to: 7.2
 Requires PHP: 5.6
-Stable tag: 1.14
+Stable tag: 1.15
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -13,7 +13,8 @@ Display cube 3D slider in your website.
 
 == Description ==
 
-Display beautiful 3D cube sliders. [Here some demonstrations](http://www.info-d-74.com/cube-3d-slider-plugin-wordpress-demos/)
+Display beautiful 3D cube sliders (compatible with multisite).
+[Here some demonstrations](http://www.info-d-74.com/cube-3d-slider-plugin-wordpress-demos/)
 
 == Installation ==
 

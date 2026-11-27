@@ -3,7 +3,7 @@
 /*
 Plugin Name: Cube 3D Slider
 Plugin URI: 
-Version: 1.14
+Version: 1.15
 Description: Display beautiful 3D cube sliders
 Author: Manu225
 Author URI: 
@@ -18,9 +18,34 @@ register_uninstall_hook(__FILE__, 'cube_3d_slider_desinstall');
 
 
 
-function cube_3d_slider_install() {
+function cube_3d_slider_install($network_wide) {
 
+	global $wpdb;
 
+	if (is_multisite() && $network_wide) {
+
+		// get ids of all sites
+
+		$blogids = $wpdb->get_col("SELECT blog_id FROM $wpdb->blogs");
+
+		foreach ($blogids as $blog_id) {
+
+			switch_to_blog($blog_id);
+
+			// create tables for each site
+			cube_3d_slider_create_table();
+
+			restore_current_blog();
+
+		}
+
+	}
+	else
+		cube_3d_slider_create_table();
+
+}
+
+function cube_3d_slider_create_table() {
 
 	global $wpdb;
 
@@ -56,6 +81,35 @@ function cube_3d_slider_install() {
 }
 
 function cube_3d_slider_desinstall() {
+
+	if (is_multisite())	{
+
+		global $wpdb;
+
+		// get ids of all sites
+
+		$blogids = $wpdb->get_col("SELECT blog_id FROM $wpdb->blogs");
+
+		foreach ($blogids as $blog_id) {
+
+			switch_to_blog($blog_id);
+
+			// create tables for each site
+
+			cube_3d_slider_drop_table();
+
+			restore_current_blog();
+
+		}
+
+	}
+	else
+
+		cube_3d_slider_drop_table();
+
+}
+
+function cube_3d_slider_drop_table() {
 
 	global $wpdb;
 
