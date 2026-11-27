@@ -39,3 +39,8 @@ Display beautiful 3D cube sliders (compatible with multisite).
 
 = V 1.12 - 2024-08-26 =
 * Fixing security issue
+
+= V 1.14 - 2025-11-28 =
+* Fixing some php warnigns
+* Adding help for shotcode parameters
+* Updaiting compatibility WP6.9
